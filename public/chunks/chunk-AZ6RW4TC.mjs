@@ -1,6 +1,6 @@
 /* istanbul ignore file -- generated npm bundle is verified by boundary and tarball smoke tests. */
 import { createRequire as __skillsLayerCreateRequire } from "node:module"; const require = __skillsLayerCreateRequire(import.meta.url);
-import{a as C,b as f,c as qe,d as Ve,e as R,f as ze,g as O,h as me,i as pe,j as ge,k as Ye}from"./chunk-FQ7O2RXV.mjs";import{c as dn}from"./chunk-YT7RFIT2.mjs";var Qi="0.2.51";var K=Symbol("one-time-api-key");function J(e){return e.replace(/mktplace_[A-Za-z0-9]{20,}/gu,"<redacted>")}function he(e,t){return typeof e=="string"?J(e).split(t).join("<redacted>"):Array.isArray(e)?e.map(n=>he(n,t)):e&&typeof e=="object"?Object.fromEntries(Object.entries(e).map(([n,i])=>[n,he(i,t)])):e}function Zi(e,t,n){if(!n)return{...e,stdout:`${J(e.stdout).split(t).join("<redacted>")}
+import{a as C,b as f,c as qe,d as Ve,e as R,f as ze,g as O,h as me,i as pe,j as ge,k as Ye}from"./chunk-FG3RLOKL.mjs";import{c as dn}from"./chunk-YT7RFIT2.mjs";var Qi="0.2.52";var K=Symbol("one-time-api-key");function J(e){return e.replace(/mktplace_[A-Za-z0-9]{20,}/gu,"<redacted>")}function he(e,t){return typeof e=="string"?J(e).split(t).join("<redacted>"):Array.isArray(e)?e.map(n=>he(n,t)):e&&typeof e=="object"?Object.fromEntries(Object.entries(e).map(([n,i])=>[n,he(i,t)])):e}function Zi(e,t,n){if(!n)return{...e,stdout:`${J(e.stdout).split(t).join("<redacted>")}
 
 ONE-TIME API KEY
 ${t}
